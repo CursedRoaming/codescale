@@ -347,6 +347,18 @@
    "report": "reports/2026-12-19.html",
    "changed": false,
    "data_date": "2026-11-06"
+  },
+  {
+   "date": "2026-12-20",
+   "run_at": "2026-12-20T00:32:46+08:00",
+   "n": 75,
+   "median": 28.5,
+   "over_be_ratio": 0.4667,
+   "sources_ok": 1,
+   "sources_total": 5,
+   "report": "reports/2026-12-20.html",
+   "changed": false,
+   "data_date": "2026-11-06"
   }
  ]
 }
